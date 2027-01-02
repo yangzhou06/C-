@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{03B035A0-AE65-46E5-BBE3-E501F5BBD957}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>并发概览</RootNamespace>
+    <AssemblyName>并发概览</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Parallel抛出异常.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Parallel抛出异常.Designer.cs">
+      <DependentUpon>Parallel抛出异常.cs</DependentUpon>
+    </Compile>
+    <Compile Include="响应式编程Observable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="响应式编程Observable.Designer.cs">
+      <DependentUpon>响应式编程Observable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="并发概述.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="并发概述.Designer.cs">
+      <DependentUpon>并发概述.cs</DependentUpon>
+    </Compile>
+    <Compile Include="并行编程.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="并行编程.Designer.cs">
+      <DependentUpon>并行编程.cs</DependentUpon>
+    </Compile>
+    <Compile Include="开始.cs" />
+    <Compile Include="数据流.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="数据流.Designer.cs">
+      <DependentUpon>数据流.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Parallel抛出异常.resx">
+      <DependentUpon>Parallel抛出异常.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="响应式编程Observable.resx">
+      <DependentUpon>响应式编程Observable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="并发概述.resx">
+      <DependentUpon>并发概述.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="并行编程.resx">
+      <DependentUpon>并行编程.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="数据流.resx">
+      <DependentUpon>数据流.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>14.0.1-beta2</Version>
+    </PackageReference>
+    <PackageReference Include="System.Reactive">
+      <Version>8.0.0-preview.1</Version>
+    </PackageReference>
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe">
+      <Version>6.1.2</Version>
+    </PackageReference>
+    <PackageReference Include="System.Threading.Tasks.Dataflow">
+      <Version>11.0.1</Version>
+    </PackageReference>
+    <PackageReference Include="System.Threading.Tasks.Extensions">
+      <Version>4.6.3</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

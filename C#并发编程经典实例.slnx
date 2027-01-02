@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="SystemReactive基础/SystemReactive基础.csproj" Id="54408336-2b1f-4538-8bfd-8c9b26bc14dc" />
+  <Project Path="并发概览/并发概览.csproj" Id="03b035a0-ae65-46e5-bbe3-e501f5bbd957" />
+  <Project Path="并行编程基础/并行编程基础.csproj" Id="ec90ae26-a861-4255-a796-a91d142fd617" />
+  <Project Path="异步流/异步流.csproj" Id="6ad844e1-5a95-4b73-acb9-e2807b0803cf" />
+  <Project Path="异步编程基础/异步编程基础.csproj" Id="3a096e02-cfa3-414b-8be7-93d00ec98e04" />
+  <Project Path="数据流基础/数据流基础.csproj" Id="3b503c43-4c6c-421a-bf9e-54da2985e4d8" />
+  <Project Path="测试/测试.csproj" Id="2114bb16-ae80-4200-b94d-4b690259cc01" />
+</Solution>
